@@ -16,52 +16,38 @@ One platform, one PR queue, one auditor portal, one exploit graph that connects 
 
 ## What we build
 
-<table>
-<tr>
-<td valign="top" width="50%">
+**Six product modules** behind a single backend and a single graph:
 
-#### Backend & Core
-- [**codelake**](https://github.com/codelake-dev/codelake) — Laravel backend powering scanning, AI Autofix, compliance evidence, the MCP runtime, and the auditor portal
-- [**api-docs**](https://github.com/codelake-dev/api-docs) — OpenAPI 3.1 spec
-- [**docs**](https://github.com/codelake-dev/docs) — User documentation
-- [**workers**](https://github.com/codelake-dev/workers) — Cloudflare Workers (scan dispatch + signup)
+- **CODE** — SAST + SCA + secrets + IaC with CVE-to-call-graph reachability proof
+- **PROTECT** — Runtime application self-protection (RASP) across 9 languages
+- **COMPLY** — Compliance evidence + auditor portal across SOC 2, ISO 27001, GDPR, HIPAA, PCI-DSS, NIS2, DORA, BSI, TISAX, C5
+- **AI** — Autofix agent that ships patches as reviewable PRs
+- **PENTEST** — Automated and human-assisted penetration testing
+- **BRIDGE** — Turn your existing REST / GraphQL APIs into agent-ready MCP servers without rewriting them
 
-#### Developer surfaces
-- [**cli**](https://github.com/codelake-dev/cli) — Go CLI · offline scan · LSP daemon · MCP server · agent-loop review
-- [**mcp-server**](https://github.com/codelake-dev/mcp-server) — `@codelake/mcp-server` stdio bridge for Claude Code, Cursor, Windsurf
-- [**vscode**](https://github.com/codelake-dev/vscode) — VS Code extension
-- [**jetbrains**](https://github.com/codelake-dev/jetbrains) — JetBrains IDE plugin
+**Developer surfaces** so the platform meets engineers where they work:
 
-</td>
-<td valign="top" width="50%">
+- CLI with offline scan, LSP daemon, MCP server, agent-loop review
+- IDE plugins for VS Code and JetBrains
+- Stand-alone npm package that bridges Claude Code / Cursor / Windsurf to the codelake API
+- `/codelake-*` slash-commands for AI tools
 
-#### SDKs
-- [**shield**](https://github.com/codelake-dev/shield) — Shield RASP SDKs · 9 languages · MIT monorepo
-- [**error-tracking**](https://github.com/codelake-dev/error-tracking) — Error-tracking SDKs · 9 languages · MIT monorepo
+**Stand-alone products** in adjacent niches:
 
-#### Standalone products
-- [**freescan**](https://github.com/codelake-dev/freescan) — Free-tier web scanner at [quickaudit.dev](https://quickaudit.dev)
-- [**mcp-scanner**](https://github.com/codelake-dev/mcp-scanner) — MCP server security scanner at [mcpscanner.app](https://mcpscanner.app)
-
-#### Marketing
-- [**website**](https://github.com/codelake-dev/website) — codelake.dev (Astro)
-- [**comingsoon**](https://github.com/codelake-dev/comingsoon) — Pre-launch teaser
-
-</td>
-</tr>
-</table>
+- **QuickAudit** at [quickaudit.dev](https://quickaudit.dev) — free-tier web scanner
+- **MCP Scanner** at [mcpscanner.app](https://mcpscanner.app) — security review for MCP server implementations
 
 ## Security disclosure
 
-Found a vulnerability? We have a structured response policy:
+Found a vulnerability in any codelake property? We have a structured response policy:
 
 - **Machine-readable:** [`codelake.dev/secrets.json`](https://codelake.dev/secrets.json) (response targets, scope, safe harbor)
 - **Email:** [security@codelake.dev](mailto:security@codelake.dev)
 - **Response targets:** Critical 4h · High 24h · Medium 7d · Low 30d
 
-## Licensing
+## Repositories
 
-Our distribution-strategic open-source pieces (CLI, MCP server, IDE extensions, Shield SDKs, Error-Tracking SDKs) ship under **MIT** so adoption stays frictionless. The backend, standalone products, and marketing surfaces are **proprietary**. Each repo's `LICENSE` is canonical.
+Most of this org is private — the source for the platform and standalone products is closed. A subset of distribution-strategic libraries (CLI, MCP server bridge, IDE plugins, Shield RASP SDKs, error-tracking SDKs) is MIT-licensed so adoption stays frictionless. Public repos appear in the list below this README; private ones power the products described above.
 
 ## Brand
 
@@ -73,6 +59,6 @@ codelake. is a registered product of **codelake Technologies LLC**, an [Akyros L
 
 *Built for engineering teams who measure twice and cut once.*
 
-[codelake.dev](https://codelake.dev) · [@codelake-dev](https://github.com/codelake-dev) · [hello@codelake.dev](mailto:hello@codelake.dev)
+[codelake.dev](https://codelake.dev) · [hello@codelake.dev](mailto:hello@codelake.dev)
 
 </div>
