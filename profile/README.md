@@ -49,16 +49,11 @@ Found a vulnerability in any codelake property? We have a structured response po
 
 Most of this org is private — the source for the platform and standalone products is closed. A subset of distribution-strategic libraries (CLI, MCP server bridge, IDE plugins, Shield RASP SDKs, error-tracking SDKs) is MIT-licensed so adoption stays frictionless. Public repos appear in the list below this README; private ones power the products described above.
 
-## Brand
+## Contact
 
-codelake. is a registered product of **codelake Technologies LLC**, an [Akyros Labs](https://akyros.com) brand. The wordmark always carries the period in `#3a9bb0` architecture-teal — that's the mark.
+- **Product:** [codelake.dev](https://codelake.dev)
+- **Support:** [hello@codelake.dev](mailto:hello@codelake.dev)
+- **Issues:** per-repo within this org
 
----
-
-<div align="center">
-
-*Built for engineering teams who measure twice and cut once.*
-
+codelake is operated by **codelake Technologies LLC**, an [Akyros Labs](https://akyros.com) brand.
 [codelake.dev](https://codelake.dev) · [hello@codelake.dev](mailto:hello@codelake.dev)
-
-</div>
