@@ -2,7 +2,7 @@
 
 # codelake.
 
-### Security intelligence platform. Six modules. One exploit graph.
+### Security intelligence platform. Six clusters. One exploit graph.
 
 [**codelake.dev**](https://codelake.dev) · [hello@codelake.dev](mailto:hello@codelake.dev)
 
@@ -12,18 +12,18 @@
 
 Traditional security scanners understand code. **codelake understands applications** — how the call graph flows, what's actually reachable from the internet, which findings would survive a real attack, and how compliance evidence maps to the code that earns it.
 
-One platform, one PR queue, one auditor portal, one exploit graph that connects them all.
+codelake runs **30+ industry scanners** across code, dependencies, cloud and runtime, correlates every result into **one exploit graph** — then ships the fix as a reviewable PR. One platform, one queue, no alert fatigue.
 
 ## What we build
 
-**Six product modules** behind a single backend and a single graph:
+**Six product clusters** behind a single backend and a single graph:
 
-- **CODE** — SAST + SCA + secrets + IaC with CVE-to-call-graph reachability proof
-- **PROTECT** — Runtime application self-protection (RASP) across 9 languages
-- **COMPLY** — Compliance evidence + auditor portal across SOC 2, ISO 27001, GDPR, HIPAA, PCI-DSS, NIS2, DORA, BSI, TISAX, C5
-- **AI** — Autofix agent that ships patches as reviewable PRs
-- **PENTEST** — Automated and human-assisted penetration testing
-- **BRIDGE** — Turn your existing REST / GraphQL APIs into agent-ready MCP servers without rewriting them
+- **SECURITY** — Scans, findings, dependencies, monitoring & reports
+- **INTELLIGENCE** — Code intelligence, AI tools & security Q&A
+- **PRIVACY** — GDPR program: RoPA, DPIA, DSR & Erasure Map
+- **ISMS** — ISO 27001: SoA, risk register & policies
+- **COMPLIANCE** — 10 frameworks, 760 controls, evidence pinned (SOC 2, ISO 27001, GDPR, HIPAA, PCI-DSS, NIS2, DORA, BSI, TISAX, C5)
+- **PLATFORM** — Settings, integrations, team, billing & API keys
 
 **Developer surfaces** so the platform meets engineers where they work:
 
@@ -35,7 +35,8 @@ One platform, one PR queue, one auditor portal, one exploit graph that connects 
 **Stand-alone products** in adjacent niches:
 
 - **QuickAudit** at [quickaudit.dev](https://quickaudit.dev) — free-tier web scanner
-- **MCP Scanner** at [mcpscanner.app](https://mcpscanner.app) — security review for MCP server implementations
+- **MCP Scanner** at [mcpscanner.dev](https://mcpscanner.dev) — security review for MCP server implementations
+- **LicScan** at [licscan.dev](https://licscan.dev) — open-source license & EU CRA compliance scanner
 
 ## Security disclosure
 
